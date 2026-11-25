@@ -20,7 +20,7 @@
 pragma solidity ^0.8.9;
 
 library ControlID {
-    bytes32 public constant CONTROL_ROOT = hex"e6feef13db7aed4a731c7b0852de1f5c89b137726073f625d05333184d3a551d";
+    bytes32 public constant CONTROL_ROOT = hex"f3c18211b444616ed87c9b2507084862811e7c3b17d1b621f98c43020bb27505";
     // NOTE: This has the opposite byte order to the value in the risc0 repository.
     bytes32 public constant BN254_CONTROL_ID = hex"0ac2eaf9d5ae64ffb75c4747fde32456e9ee6db3b32350cb2a0614ba91d081de";
 }
