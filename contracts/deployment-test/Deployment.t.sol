@@ -35,6 +35,7 @@ import {TestReceipt as TestReceiptV21} from "../test/TestReceiptV2_1.sol";
 import {TestReceipt as TestReceiptV22} from "../test/TestReceiptV2_2.sol";
 import {TestReceipt as TestReceiptV30} from "../test/TestReceiptV3_0.sol";
 import {TestReceipt as TestReceiptV31} from "../test/TestReceiptV3_1.sol";
+import {TestReceipt as TestReceiptV32} from "../test/TestReceiptV3_2.sol";
 import {TestSetInclusionReceipt as TestSetInclusionReceiptV07} from "../test/TestSetInclusionReceiptV0_7.sol";
 import {TestSetInclusionReceipt as TestSetInclusionReceiptV09} from "../test/TestSetInclusionReceiptV0_9.sol";
 
@@ -73,6 +74,10 @@ library TestReceipts {
         if (selector == getFirst4Bytes(TestReceiptV31.SEAL)) {
             bytes32 claimDigest = ReceiptClaimLib.ok(TestReceiptV31.IMAGE_ID, sha256(TestReceiptV31.JOURNAL)).digest();
             return (true, RiscZeroReceipt({seal: TestReceiptV31.SEAL, claimDigest: claimDigest}));
+        }
+        if (selector == getFirst4Bytes(TestReceiptV32.SEAL)) {
+            bytes32 claimDigest = ReceiptClaimLib.ok(TestReceiptV32.IMAGE_ID, sha256(TestReceiptV32.JOURNAL)).digest();
+            return (true, RiscZeroReceipt({seal: TestReceiptV32.SEAL, claimDigest: claimDigest}));
         }
         if (selector == getFirst4Bytes(TestSetInclusionReceiptV07.SEAL)) {
             bytes32 claimDigest = ReceiptClaimLib.ok(

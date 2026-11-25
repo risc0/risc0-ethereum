@@ -33,8 +33,9 @@ import {
     SystemStateLib,
     VerificationFailed
 } from "../src/IRiscZeroVerifier.sol";
-import {ControlID, RiscZeroGroth16Verifier} from "../src/groth16/RiscZeroGroth16Verifier.sol";
-import {TestReceipt} from "./TestReceiptV3_1.sol";
+import {ControlID, RiscZeroGroth16Verifier, SelectorMismatch} from "../src/groth16/RiscZeroGroth16Verifier.sol";
+import {TestReceipt as TestReceiptV31} from "./TestReceiptV3_1.sol";
+import {TestReceipt} from "./TestReceiptV3_2.sol";
 
 contract RiscZeroGroth16VerifierTest is Test {
     using OutputLib for Output;
@@ -137,7 +138,25 @@ contract RiscZeroGroth16VerifierTest is Test {
         verifier.verifyIntegrity(RiscZeroReceipt(TEST_RECEIPT.seal, TEST_RECEIPT_CLAIM.digest()));
     }
 
+    // The 3.1 receipt was proven against the previous control root (the rv32im circuit, and so
+    // the lift programs, changed in 3.2). It must be rejected as is, by its selector, and also
+    // when it claims the selector of this verifier.
+    function testRejectsV31Receipt() external {
+        bytes32 claimDigest = ReceiptClaimLib.ok(TestReceiptV31.IMAGE_ID, sha256(TestReceiptV31.JOURNAL)).digest();
+        bytes memory seal = TestReceiptV31.SEAL;
+        bytes4 selector = verifier.SELECTOR();
+
+        vm.expectRevert(abi.encodeWithSelector(SelectorMismatch.selector, bytes4(hex"e71e6620"), selector));
+        verifier.verifyIntegrity(RiscZeroReceipt(seal, claimDigest));
+
+        for (uint256 i = 0; i < 4; i++) {
+            seal[i] = selector[i];
+        }
+        vm.expectRevert(VerificationFailed.selector);
+        verifier.verifyIntegrity(RiscZeroReceipt(seal, claimDigest));
+    }
+
     function testSelectorIsStable() external view {
-        require(verifier.SELECTOR() == hex"e71e6620");
+        require(verifier.SELECTOR() == hex"d88fb205");
     }
 }
