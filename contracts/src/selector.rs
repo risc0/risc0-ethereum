@@ -47,7 +47,7 @@ pub enum Selector {
     Groth16V2_2 = 0xbb001d44,
     Groth16V3_0 = 0x73c457ba,
     Groth16V3_1 = 0xe71e6620,
-    Groth16V3_2 = 0xd88fb205,
+    Groth16V3_2 = 0x2f34b762,
     SetVerifierV0_1 = 0xbfca9ccb,
     SetVerifierV0_2 = 0x16a15cc8,
     SetVerifierV0_4 = 0xf443ad7b,
@@ -76,7 +76,7 @@ impl TryFrom<u32> for Selector {
             0xbb001d44 => Ok(Selector::Groth16V2_2),
             0x73c457ba => Ok(Selector::Groth16V3_0),
             0xe71e6620 => Ok(Selector::Groth16V3_1),
-            0xd88fb205 => Ok(Selector::Groth16V3_2),
+            0x2f34b762 => Ok(Selector::Groth16V3_2),
             0xbfca9ccb => Ok(Selector::SetVerifierV0_1),
             0x16a15cc8 => Ok(Selector::SetVerifierV0_2),
             0xf443ad7b => Ok(Selector::SetVerifierV0_4),
@@ -124,7 +124,7 @@ impl Selector {
             )
             .unwrap()),
             Selector::Groth16V3_2 => Ok(Digest::from_hex(
-                "d88fb205290a90c1a3f18773f5056d814a9202c6cdeef0c8ab114be74e25ecf7",
+                "2f34b762b3b9a25873f167d89564d1ca82713587e94cb63d6b6da047a903e605",
             )
             .unwrap()),
             Selector::SetVerifierV0_1 => Ok(Digest::from_hex(

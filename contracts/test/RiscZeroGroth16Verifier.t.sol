@@ -157,6 +157,6 @@ contract RiscZeroGroth16VerifierTest is Test {
     }
 
     function testSelectorIsStable() external view {
-        require(verifier.SELECTOR() == hex"d88fb205");
+        require(verifier.SELECTOR() == hex"2f34b762");
     }
 }
