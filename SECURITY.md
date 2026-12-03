@@ -28,8 +28,9 @@ If the issue is sensitive, please encrypt your email using the provided GPG key:
 
 ```text
 -----BEGIN PGP PUBLIC KEY BLOCK-----
+
 mDMEZliTRxYJKwYBBAHaRw8BAQdAQgoOhjMWzZEPw+rXzQif8l3HVo64OaLv53rU
-CfRpc20KlJJU0MgWmVybyBTZWN1cml0eSA8c2VjdXJpdHlAcmlzY3plcm8uY29t
+OCfRpc20KlJJU0MgWmVybyBTZWN1cml0eSA8c2VjdXJpdHlAcmlzY3plcm8uY29t
 PoiZBBMWCgBBFiEEO6xZqcHWQYsOpJDgdbABWzarPhwFAmZYk0cCGwMFCQWjmoAF
 CwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQdbABWzarPhxfJwEA4FcjCNT2
 T+20eg3HLx9WSGqugBs36w8moKO2EDQGPZwBANAc1XJ6TEVZ7LQc2hNTI8LYnREy
