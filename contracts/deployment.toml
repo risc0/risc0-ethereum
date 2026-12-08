@@ -264,6 +264,13 @@ selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
 
+[[chains.ethereum-sepolia.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
+
 ###
 
 [chains.ethereum-hoodi]
@@ -325,6 +332,13 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+
+[[chains.ethereum-hoodi.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
 
 ###
 
@@ -489,6 +503,13 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+
+[[chains.arbitrum-sepolia.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
 
 ###
 
@@ -658,6 +679,13 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+
+[[chains.avalanche-fuji.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
 
 ###
 
@@ -883,6 +911,13 @@ selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
 
+[[chains.base-sepolia.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
+
 ###
 
 [chains.optimism-mainnet]
@@ -1048,6 +1083,13 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+
+[[chains.optimism-sepolia.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
+estop = "0x34866EF17DD871DB8865E6f41BCEc8DBc876Ee50"
 
 ###
 
@@ -1218,6 +1260,13 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0xfBD966F11DfE6568c3937e115C170aAB6F0A75eE"
 estop = "0x5c5c70603de9D149CEB97c603b588ca1523eDf80"
+
+[[chains.linea-sepolia.verifiers]]
+name = "RiscZeroGroth16Verifier"
+version = "3.2.0"
+selector = "0x2f34b762"
+verifier = "0xA19AcD3D1edec797Dd84e36DBa7f58a08D0704B9"
+estop = "0x7B22e49f33efCef4Bd00549224167c7190316334"
 
 ###
 
