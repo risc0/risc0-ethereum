@@ -236,10 +236,14 @@ contract DeploymentTest is Test {
                 TestReceipts.getTestReceipt(verifierConfig.selector);
             if (testReceiptExists) {
                 // Check that a direct call to the verifier works. Note that this bypasses the estop.
+                // Skipped for a stopped verifier: a set verifier checks its root through the router,
+                // so its implementation reverts once the Groth16 verifier behind that root is stopped.
                 console2.log(
                     "Running direct verification of receipt with selector %x", uint256(uint32(verifierConfig.selector))
                 );
-                verifierImpl.verifyIntegrity(testReceipt);
+                if (!verifierConfig.stopped) {
+                    verifierImpl.verifyIntegrity(testReceipt);
+                }
 
                 // Check that a direct call to the verifier works. Note that this bypasses the estop.
                 console2.log(
