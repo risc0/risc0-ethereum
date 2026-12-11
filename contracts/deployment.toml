@@ -107,7 +107,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -436,7 +435,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -617,7 +615,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -823,7 +820,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -1038,7 +1034,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -1222,7 +1217,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0xA19AcD3D1edec797Dd84e36DBa7f58a08D0704B9"
 estop = "0xE3308204B1B4eE06Ca51fed72315a2fe205CdA1E"
-unroutable = true # remove when added to the router
 
 ###
 
@@ -1368,7 +1362,6 @@ version = "3.2.0"
 selector = "0x2f34b762"
 verifier = "0x1C41Bfb0C782a517B68ac7aD6e737aFE3f85d7d3"
 estop = "0x67eC624D32D58Ae15E867411204a2D1D7Cec2069"
-unroutable = true # remove when added to the router
 
 ###
 
