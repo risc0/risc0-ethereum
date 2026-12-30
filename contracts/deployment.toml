@@ -100,6 +100,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.ethereum-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -270,6 +271,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.ethereum-sepolia.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -339,6 +341,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.ethereum-hoodi.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -428,6 +431,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.arbitrum-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -517,6 +521,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.arbitrum-sepolia.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -608,6 +613,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.avalanche-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -700,6 +706,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.avalanche-fuji.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -813,6 +820,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.base-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -938,6 +946,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.base-sepolia.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -1027,6 +1036,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.optimism-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -1118,6 +1128,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0xA1DCB16cb765b3CA71605339F0C37Bfe0F60bA29"
+stopped = true
 
 [[chains.optimism-sepolia.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -1210,6 +1221,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0xfBD966F11DfE6568c3937e115C170aAB6F0A75eE"
 estop = "0x8ac4A362717578952e1c7A4699177b04DfddFd4b"
+stopped = true
 
 [[chains.linea-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -1302,6 +1314,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0xfBD966F11DfE6568c3937e115C170aAB6F0A75eE"
 estop = "0x5c5c70603de9D149CEB97c603b588ca1523eDf80"
+stopped = true
 
 [[chains.linea-sepolia.verifiers]]
 name = "RiscZeroGroth16Verifier"
@@ -1355,6 +1368,7 @@ version = "3.1.0"
 selector = "0xe71e6620"
 verifier = "0x8c915b5071206C6E328BC18529586c513408aB3b"
 estop = "0x5144A37e65fd032F628663Cb21E16490378a8630"
+stopped = true
 
 [[chains.polygon-mainnet.verifiers]]
 name = "RiscZeroGroth16Verifier"
